@@ -1,0 +1,47 @@
+.loading {
+    color: #6c757d;
+    font-style: italic;
+}
+
+.summary-item {
+    margin-bottom: 10px;
+}
+
+.summary-item strong {
+    display: inline-block;
+    min-width: 120px;
+}
+
+.no-data {
+    color: #6c757d;
+    font-style: italic;
+    text-align: center;
+}
+
+.btn-sm {
+    padding: 0.1rem 0.3rem;
+    font-size: 0.75rem;
+}
+
+.btn-outline-secondary {
+    background-color: rgba(13, 110, 253,1);
+    color: white;
+    border: none;
+}
+
+.btn-outline-secondary:hover {
+    background-color: rgb(168, 203, 255);
+    color: white;
+}
+
+.table th {
+    background-color: #f8f9fa;
+}
+
+.card {
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+}
+
+.card-title {
+    color:rgba(13, 110, 253,1);
+}
