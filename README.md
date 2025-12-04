@@ -10,6 +10,14 @@ This application allows users to:
 - See summary statistics including total spend and spend by provider
 - Reset filters to view all data
 
+## Screenshots
+
+### Main View (No Filters)
+![Cloud Spending Viewer - Main View](Cloud_Spending_Viewer_index.html_no_filters.png)
+
+### Filtered and Sorted View
+![Cloud Spending Viewer - Filters & Sorting](Cloud_Spending_Viewer_index.html_filters&amp;sorting.png)
+
 ## Tech Stack
 
 - **Frontend**: HTML, CSS (Bootstrap 5), Vanilla JavaScript
